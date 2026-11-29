@@ -152,5 +152,5 @@ mismas piezas.
 | Capa semántica (47 vistas) | ✅ En producción |
 | Paneles operativos (6 cuadros, 62 widgets) | ✅ En producción |
 | Agentes de investigación | ✅ Operativos |
-| Reglas de calidad como código versionado | 📄 En curso: los umbrales viven hoy en las definiciones de las vistas y deberían pasar a un repositorio con tests de regresión |
-| Tests de calidad del dato | 📄 Pendiente: assertions automáticas sobre la capa semántica |
+| Reglas de calidad como código versionado | ✅ Publicadas en [`operational-data-etl`](https://github.com/este314/operational-data-etl), con versionado y tests de regresión |
+| Tests de calidad del dato | ✅ Fixtures sintéticos y comprobación del contrato esquema/código en [`operational-data-etl`](https://github.com/este314/operational-data-etl) |

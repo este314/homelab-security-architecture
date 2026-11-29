@@ -123,6 +123,8 @@ flowchart TB
 
 > Los nodos de ingesta de datos operativos del pilar 5 se apoyan en el mismo bus,
 > por eso el diagrama de ese flujo está en [`docs/diagramas/D4`](docs/diagramas/).
+> La implementación anonimizada del ETL y su capa semántica viven en
+> [`operational-data-etl`](https://github.com/este314/operational-data-etl).
 
 ---
 
@@ -293,8 +295,10 @@ de informes y analítica.
 > genéricos de *telemetría y flujos de datos operativos*. No se nombran
 > instalaciones, áreas geográficas, equipos concretos ni la instancia de
 > visualización que lo sirve: son identificadores de una operación real y
-> Omnipresente fuera de este repositorio. Detalle del flujo en
-> [`docs/pipeline-datos.md`](docs/pipeline-datos.md).
+> omnipresente fuera de este repositorio. Detalle del flujo en
+> [`docs/pipeline-datos.md`](docs/pipeline-datos.md). El código, las reglas de
+> calidad y los contratos SQL publicados están en
+> [`operational-data-etl`](https://github.com/este314/operational-data-etl).
 
 ---
 
